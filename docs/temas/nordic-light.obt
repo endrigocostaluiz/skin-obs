@@ -745,7 +745,14 @@ QMenu > QWidget:selected {
     border-left: 3px solid #2563EB;
 }
 
-QTabBar::tab:selected { color: #2563EB; border-bottom: 2px solid #2563EB; font-weight: 700; }
+/* Yami paints the selected tab with --primary: the background must be overridden too, or accent text vanishes */
+QTabBar::tab:selected {
+    background: #D9E3F7;
+    color: #1A45A5;
+    border: 1px solid #D9E3F7;
+    border-bottom: 2px solid #2563EB;
+    font-weight: 700;
+}
 
 OBSBasicStatusBar { background: #F8FAFC; border-top: 1px solid #CBD5E1; }
 QStatusBar QLabel, StatusBarWidget QLabel {
